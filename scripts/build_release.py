@@ -24,6 +24,7 @@ COMMON_FILES = (
     "README.local.zh-CN.md",
     "SECURITY.md",
     "assets/desktop-preview.png",
+    "assets/gemini-file-readback.jpg",
     "docs/RELEASING.md",
     "local.toml",
     "serve_local.py",

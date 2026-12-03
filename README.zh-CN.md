@@ -6,9 +6,15 @@
 
 连接后可以在 Gemini 聊天中使用。有 Task 入口的账号也可以在 Task 中调用。接入指南会带你检查账号条件、配置 HTTPS 地址和完成 GitHub 授权。
 
-[Gemini 网页接入指南](README.gemini.zh-CN.md) · [English](README.md) · [MIT 许可证](LICENSE.md)
+[下载 Windows 版](#下载-windows-版) · [Gemini 网页接入指南](README.gemini.zh-CN.md) · [English](README.md) · [MIT 许可证](LICENSE.md)
 
-![Windows MCP 桌面版界面，展示网关状态和配置入口](assets/desktop-preview.png)
+## Gemini 网页实测
+
+在 Gemini 网页输入 `@`，选中 **Windows Desktop MCP**，请它在 Windows 上新建 `Gemini-Hello.txt`，写入一句问候，再读回原文。Gemini 弹出文件操作确认时，选择 **Allow once（仅允许一次）**。
+
+![Gemini 网页回复中显示的测试文件读回内容](assets/gemini-file-readback.jpg)
+
+截图是 Gemini 读回的问候。要自己试一次，请在 Windows MCP 中启用「完整桌面」，给 Gemini 一个空测试文件夹的路径，最后在 Windows 里打开新文件核对内容。[Gemini 网页接入指南](README.gemini.zh-CN.md)
 
 ## 下载 Windows 版
 
@@ -33,6 +39,8 @@ Invoke-WebRequest -Uri "$repo/releases/latest/download/$file" -OutFile $file
 </details>
 
 ### 桌面版怎么用
+
+![Windows MCP 桌面版界面，展示网关状态和配置入口](assets/desktop-preview.png)
 
 1. 右键 ZIP，选择 **全部解压缩**，解压到你有写入权限的新文件夹，例如「文档」里的 `Windows MCP Desktop`。
 2. 打开解压后的文件夹，双击 `Start-Windows-MCP.exe`。会出现 **Windows MCP** 窗口，无需打开命令行。如果 Windows 提示启动器未签名，先确认来自本项目发布页，并按下文核对 ZIP 的校验值。

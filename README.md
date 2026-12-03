@@ -6,9 +6,15 @@ Start Windows MCP on your PC, then add it under **Connected Apps → Custom apps
 
 Use the connected app in Gemini chat. If your account offers Task, you can use it there too. The setup guide explains account eligibility, the HTTPS address, and GitHub sign-in.
 
-[Gemini web setup](README.gemini.md) · [简体中文](README.zh-CN.md) · [MIT license](LICENSE.md)
+[Download for Windows](#download-for-windows) · [Gemini web setup](README.gemini.md) · [简体中文](README.zh-CN.md) · [MIT license](LICENSE.md)
 
-![Windows MCP desktop app showing gateway status and setup links](assets/desktop-preview.png)
+## Gemini web demo
+
+In a browser test, we selected **Windows Desktop MCP** with `@` and asked Gemini to create `Gemini-Hello.txt` on a Windows PC, write a greeting, and read it back. We used **Allow once** for the file actions.
+
+![Gemini's web reply showing the greeting it read from the test file](assets/gemini-file-readback.jpg)
+
+The screenshot shows Gemini's readback in Chinese. The file contained “Hello! This is a greeting from Gemini via MCP.” To try it on your PC, enable **Full desktop**, name an empty test folder in your prompt, and open the new file in Windows to check the result. [Gemini web setup](README.gemini.md)
 
 ## Download for Windows
 
@@ -33,6 +39,8 @@ Invoke-WebRequest -Uri "$repo/releases/latest/download/$file" -OutFile $file
 </details>
 
 ### Desktop app
+
+![Windows MCP desktop app showing gateway status and setup links](assets/desktop-preview.png)
 
 1. Right-click the ZIP in File Explorer and choose **Extract All**. Pick a new folder you can write to, such as `Documents\Windows MCP Desktop`.
 2. Open that folder and double-click `Start-Windows-MCP.exe`. The **Windows MCP** window opens without a console. If Windows asks about the unsigned launcher, check that this is the file from this project's release and verify the ZIP hash below before opening it.
