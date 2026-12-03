@@ -2,7 +2,9 @@
 
 [简体中文](README.gemini.zh-CN.md) · [Project home](README.md)
 
-For **Gemini CLI** on this PC, use [local setup](README.md#command-line-package). This guide is for using Windows MCP in Gemini at **gemini.google.com**, including Task when your account offers it.
+Use **gemini.google.com** to control your own Windows PC through Windows MCP. You can skip installing Antigravity. Set up the connection in Gemini, then use it in chat or in Task if your account offers it.
+
+For **Gemini CLI** on this PC, follow the [local setup guide](README.md#command-line-package).
 
 Check your account before downloading anything extra. In Gemini on the web, open **Settings → Connected Apps**, sometimes under **Personal Intelligence**, and look for **Custom apps**. In Google's current documentation, custom apps are in English and require a personal account, age 18 or over, US availability, and History turned on. [Gemini's eligibility and setup help](https://support.google.com/gemini/answer/17209137?hl=en)
 

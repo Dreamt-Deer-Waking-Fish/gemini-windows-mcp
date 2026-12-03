@@ -2,7 +2,9 @@
 
 [English](README.gemini.md) · [返回项目首页](README.zh-CN.md)
 
-如果你用的是本机的 **Gemini CLI**，按[首页的命令行步骤](README.zh-CN.md#命令行版怎么用)注册即可。本页适合想从 **gemini.google.com** 的聊天或 Task 使用 Windows MCP 的人。
+用 **gemini.google.com** 操作你自己的 Windows 电脑，可以跳过安装 Antigravity。按本文设置 Windows MCP 并在 Gemini 网页完成连接后，就可以在聊天里使用。有 Task 入口的账号也可以在 Task 中调用。
+
+使用本机 **Gemini CLI** 的用户可以按[首页的命令行步骤](README.zh-CN.md#命令行版怎么用)注册。
 
 先打开 Gemini 网页，在 **Settings → Connected Apps** 找 **Custom apps（自定义应用）**。有些账号要先点 **Personal Intelligence**。按 Google 当前说明，这项功能要求美国地区、已满 18 岁、个人 Google 账号、开启 History，并且入口仅提供英文。你的界面里还要能看到 Task，才可以在 Task 中使用。 [Gemini 官方接入条件](https://support.google.com/gemini/answer/17209137?hl=en)
 

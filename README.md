@@ -1,10 +1,12 @@
-# Windows MCP
+# Gemini Windows MCP
 
-[简体中文](README.zh-CN.md) · [Gemini web setup](README.gemini.md) · [MIT license](LICENSE.md)
+**Control your own Windows PC from Gemini in your browser. Skip the Antigravity install.**
 
-Connect an AI assistant to the Windows PC in front of you. It can open an app, look at a window, click or type, and work with files you name. For example, ask it to open Notepad for a quick UI test, or create and read back a small report.
+Start Windows MCP on your PC, then add it under **Connected Apps → Custom apps** in Gemini. With **Full desktop** enabled, you can ask Gemini to open Notepad, take a screenshot, click or type, or create and read back a file in a folder you choose.
 
-The desktop app puts configuration and status in one window. The command-line package gives local MCP clients a server they can start themselves.
+Use the connected app in Gemini chat. If your account offers Task, you can use it there too. The setup guide explains account eligibility, the HTTPS address, and GitHub sign-in.
+
+[Gemini web setup](README.gemini.md) · [简体中文](README.zh-CN.md) · [MIT license](LICENSE.md)
 
 ![Windows MCP desktop app showing gateway status and setup links](assets/desktop-preview.png)
 

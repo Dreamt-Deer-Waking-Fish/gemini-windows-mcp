@@ -1,10 +1,12 @@
-# Windows MCP
+# Gemini Windows MCP
 
-[English](README.md) · [Gemini 网页接入指南](README.gemini.zh-CN.md) · [MIT 许可证](LICENSE.md)
+**直接用 Gemini 网页操作你自己的 Windows 电脑，可以跳过安装 Antigravity。**
 
-让 AI 助手操作你眼前的这台 Windows 电脑。它可以打开软件、查看窗口、点击和输入，也可以读取或创建你指定的文件。比如，让助手打开记事本做一次界面测试，或者把一份小报告写进指定文件夹，再读给你核对。
+在自己的电脑上启动 Windows MCP，再到 Gemini 的 **Connected Apps → Custom apps（自定义应用）** 添加连接。启用「完整桌面」后，你可以在网页里让 Gemini 打开记事本、截图、点击或输入，也可以指定一个文件夹，让它新建文件并读回内容。
 
-桌面版把配置和运行状态放在一个窗口里。命令行版适合已经在用 Codex 或 Gemini CLI 的用户。
+连接后可以在 Gemini 聊天中使用。有 Task 入口的账号也可以在 Task 中调用。接入指南会带你检查账号条件、配置 HTTPS 地址和完成 GitHub 授权。
+
+[Gemini 网页接入指南](README.gemini.zh-CN.md) · [English](README.md) · [MIT 许可证](LICENSE.md)
 
 ![Windows MCP 桌面版界面，展示网关状态和配置入口](assets/desktop-preview.png)
 
