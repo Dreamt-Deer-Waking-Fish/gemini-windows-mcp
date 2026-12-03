@@ -1,0 +1,9 @@
+[server]
+transport = "stdio"
+language = "zh-CN"
+
+[control]
+enabled = true
+policy = "relaxed"
+idle_timeout_seconds = 10.0
+consent_countdown_seconds = 0

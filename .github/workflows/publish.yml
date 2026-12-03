@@ -1,0 +1,74 @@
+name: Windows downloads
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: '0.13.12'
+
+      - name: Build portable Windows downloads
+        shell: pwsh
+        run: |
+          uv run --no-project --python 3.14.10 scripts/build_release.py --output-dir dist --work-dir "$env:RUNNER_TEMP\windows-mcp-build"
+
+      - name: Verify the extracted downloads
+        shell: pwsh
+        run: |
+          uv run --no-project --python 3.14.10 scripts/verify_release.py --release-dir dist --work-dir "$env:RUNNER_TEMP\windows-mcp-verify"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows-mcp-downloads
+          path: |
+            dist/Windows-MCP-Desktop-win-x64.zip
+            dist/Windows-MCP-CLI-win-x64.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          compression-level: 0
+
+  prepare-release:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: windows-mcp-downloads
+          path: dist
+
+      - name: Prepare draft GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$RELEASE_TAG" \
+            dist/Windows-MCP-Desktop-win-x64.zip \
+            dist/Windows-MCP-CLI-win-x64.zip \
+            dist/SHA256SUMS.txt \
+            --draft --verify-tag --title "Windows MCP $RELEASE_TAG" --notes-file - <<'NOTES'
+          ## Downloads / 下载
+
+          - **Desktop / 桌面版** — Extract the ZIP, then open `Start-Windows-MCP.exe`. 解压后双击启动。
+          - **CLI / 命令行版** — Run `windows-mcp.cmd --help` after extraction. 解压后运行这条命令查看接入方法。
+          - **SHA256SUMS.txt** — Checksums for both downloads. 两个 ZIP 的校验值。
+
+          See the repository README for setup instructions. Gemini 网页接入步骤见仓库的中文指南。
+          NOTES
